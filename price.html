@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>料金案内 | やすらぎ介護タクシー</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+  <link rel="stylesheet" href="src/styles/animations.css">
+  <link rel="stylesheet" href="src/styles/blog.css">
+  <link rel="stylesheet" href="src/styles/pages.css">
+</head>
+<body>
+  <header class="header scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon">🚗</span>
+        <div class="header__logo-text">
+          <span class="header__logo-main" style="color:var(--primary)">やすらぎ</span>
+          <span class="header__logo-sub" style="color:var(--text-light)">介護タクシー</span>
+        </div>
+      </a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html#service" class="header__nav-link">サービス</a></li>
+          <li><a href="index.html#features" class="header__nav-link">選ばれる理由</a></li>
+          <li><a href="price.html" class="header__nav-link" style="color:var(--primary);font-weight:700;">料金案内</a></li>
+          <li><a href="blog.html" class="header__nav-link">ブログ</a></li>
+          <li><a href="about.html" class="header__nav-link">会社案内</a></li>
+          <li><a href="contact.html" class="header__nav-link header__nav-link--cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:0120-000-000" class="header__tel">
+          <span class="header__tel-icon">📞</span>
+          <div>
+            <span class="header__tel-label">お気軽にどうぞ</span>
+            <span class="header__tel-number">0120-000-000</span>
+          </div>
+        </a>
+        <button class="header__menu-btn" id="menuBtn"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <ul class="mobile-menu__list">
+        <li><a href="index.html" class="mobile-menu__link">ホーム</a></li>
+        <li><a href="price.html" class="mobile-menu__link">料金案内</a></li>
+        <li><a href="blog.html" class="mobile-menu__link">ブログ</a></li>
+        <li><a href="about.html" class="mobile-menu__link">会社案内</a></li>
+        <li><a href="contact.html" class="mobile-menu__link">お問い合わせ</a></li>
+      </ul>
+      <a href="tel:0120-000-000" class="mobile-menu__tel">📞 0120-000-000</a>
+    </nav>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg"></div>
+      <div class="page-hero__content">
+        <span class="page-hero__label">PRICE</span>
+        <h1 class="page-hero__title">料金案内</h1>
+        <p class="page-hero__desc">明朗会計・事前見積もり無料。隠れた費用は一切ありません。</p>
+        <div class="page-hero__breadcrumb">
+          <a href="index.html">ホーム</a><span>›</span><span>料金案内</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--bg-light)">
+      <div class="container">
+        <!-- 料金の基本説明 -->
+        <div class="price-intro reveal-up">
+          <div class="price-intro__icon">💴</div>
+          <div>
+            <h2 class="price-intro__title">わかりやすい料金体系</h2>
+            <p class="price-intro__desc">介護タクシーの料金は「タクシー運賃（車代）」＋「介助料金」で構成されます。事前に正確な金額をお伝えしますので、ご安心ください。</p>
+          </div>
+        </div>
+
+        <!-- 料金表 -->
+        <div class="section-header" style="margin-top:48px">
+          <span class="section-label reveal-up">FARE</span>
+          <h2 class="section-title reveal-up delay-1">タクシー運賃（車代）</h2>
+          <p class="section-desc reveal-up delay-2">メーター制。一般タクシーと同じ運賃体系です。</p>
+        </div>
+
+        <div class="price-table reveal-up">
+          <table>
+            <thead>
+              <tr>
+                <th>距離</th>
+                <th>料金（目安）</th>
+                <th>備考</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>初乗り（1.2kmまで）</td>
+                <td class="price-highlight">500円〜</td>
+                <td>メーター起動時</td>
+              </tr>
+              <tr>
+                <td>〜5km</td>
+                <td class="price-highlight">1,200円〜</td>
+                <td>目安金額です</td>
+              </tr>
+              <tr>
+                <td>〜10km</td>
+                <td class="price-highlight">2,200円〜</td>
+                <td>目安金額です</td>
+              </tr>
+              <tr>
+                <td>〜20km</td>
+                <td class="price-highlight">4,000円〜</td>
+                <td>目安金額です</td>
+              </tr>
+              <tr>
+                <td>深夜・早朝割増</td>
+                <td class="price-highlight">2割増</td>
+                <td>22:00〜翌5:00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="section-header" style="margin-top:60px">
+          <h2 class="section-title reveal-up">介助料金</h2>
+          <p class="section-desc reveal-up delay-1">乗降介助・身体介護のプロが対応します。</p>
+        </div>
+
+        <div class="price-cards reveal-up">
+          <div class="price-card">
+            <div class="price-card__header">
+              <span class="price-card__icon">🚶</span>
+              <h3 class="price-card__title">乗降介助のみ</h3>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__amount">500</span>
+              <span class="price-card__unit">円〜/回</span>
+            </div>
+            <ul class="price-card__list">
+              <li>乗降時の介助</li>
+              <li>荷物の積み下ろし</li>
+              <li>乗車中の安全確認</li>
+            </ul>
+          </div>
+          <div class="price-card price-card--featured">
+            <div class="price-card__badge">人気</div>
+            <div class="price-card__header">
+              <span class="price-card__icon">🤝</span>
+              <h3 class="price-card__title">乗降介助＋院内付き添い</h3>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__amount">1,500</span>
+              <span class="price-card__unit">円〜/時間</span>
+            </div>
+            <ul class="price-card__list">
+              <li>乗降時の介助</li>
+              <li>院内での付き添い</li>
+              <li>受付・会計の補助</li>
+              <li>薬局への同行</li>
+            </ul>
+          </div>
+          <div class="price-card">
+            <div class="price-card__header">
+              <span class="price-card__icon">🛏️</span>
+              <h3 class="price-card__title">ストレッチャー対応</h3>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__amount">2,000</span>
+              <span class="price-card__unit">円〜/回</span>
+            </div>
+            <ul class="price-card__list">
+              <li>ストレッチャー乗降介助</li>
+              <li>体位保持サポート</li>
+              <li>移乗介助</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 定期利用割引 -->
+        <div class="price-special reveal-up" style="margin-top:60px">
+          <div class="price-special__header">
+            <span class="price-special__icon">🎉</span>
+            <h2 class="price-special__title">定期利用でお得になります</h2>
+          </div>
+          <div class="price-special__grid">
+            <div class="price-special__item">
+              <h3>月10回以上のご利用</h3>
+              <p class="price-special__disc">介助料金 <strong>10%OFF</strong></p>
+            </div>
+            <div class="price-special__item">
+              <h3>月20回以上のご利用</h3>
+              <p class="price-special__disc">介助料金 <strong>15%OFF</strong></p>
+            </div>
+            <div class="price-special__item">
+              <h3>回数券（10枚綴り）</h3>
+              <p class="price-special__disc">1回分 <strong>無料</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 注意事項 -->
+        <div class="price-notes reveal-up" style="margin-top:48px">
+          <h3 class="price-notes__title">📋 料金に関する注意事項</h3>
+          <ul>
+            <li>上記料金はすべて税込表示です。</li>
+            <li>高速道路料金・駐車場料金が別途かかる場合があります。</li>
+            <li>介護保険・障害者総合支援法の適用には条件があります。事前にご相談ください。</li>
+            <li>長距離・特殊な対応が必要な場合は別途お見積もりいたします。</li>
+            <li>キャンセル料：予約当日の2時間前以降は50%、当日無断キャンセルは100%</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="cta-banner__bg"></div>
+      <div class="container">
+        <div class="cta-banner__content reveal-up">
+          <h2 class="cta-banner__title">事前見積もり・ご相談は無料です</h2>
+          <p class="cta-banner__desc">お気軽にお問い合わせください。最適なプランをご提案します。</p>
+          <div class="cta-banner__actions">
+            <a href="contact.html" class="btn btn--white btn--large">📋 無料見積もり依頼</a>
+            <a href="tel:0120-000-000" class="btn btn--outline-white btn--large">📞 0120-000-000</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo"><span>🚗</span><div><span class="footer__logo-main">やすらぎ介護タクシー</span><span class="footer__logo-sub">Yasuragi Care Taxi</span></div></a>
+          <p class="footer__tagline">あなたの「行きたい」を、全力でサポートします。</p>
+        </div>
+        <nav class="footer__nav">
+          <div class="footer__nav-col"><h4 class="footer__nav-title">リンク</h4><ul><li><a href="index.html">ホーム</a></li><li><a href="price.html">料金案内</a></li><li><a href="blog.html">ブログ</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></div>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom"><div class="container footer__bottom-inner"><p class="footer__copy">© 2024 やすらぎ介護タクシー All Rights Reserved.</p></div></div>
+  </footer>
+
+  <div class="floating-cta" id="floatingCta">
+    <a href="tel:0120-000-000" class="floating-cta__tel"><span>📞</span><span>電話する</span></a>
+    <a href="contact.html" class="floating-cta__contact"><span>📋</span><span>相談する</span></a>
+  </div>
+  <button class="back-to-top" id="backToTop">▲</button>
+  <script src="src/components/main.js"></script>
+</body>
+</html>

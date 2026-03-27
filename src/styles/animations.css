@@ -1,0 +1,136 @@
+/* ============================================
+   アニメーション・リビールエフェクト
+   ============================================ */
+
+/* ===== BASE REVEAL ===== */
+.reveal-up,
+.reveal-left,
+.reveal-right {
+  opacity: 0;
+  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.reveal-up { transform: translateY(40px); }
+.reveal-left { transform: translateX(-40px); }
+.reveal-right { transform: translateX(40px); }
+
+.reveal-up.visible,
+.reveal-left.visible,
+.reveal-right.visible {
+  opacity: 1;
+  transform: translate(0);
+}
+
+/* ===== DELAYS ===== */
+.delay-1 { transition-delay: 0.15s; }
+.delay-2 { transition-delay: 0.3s; }
+.delay-3 { transition-delay: 0.45s; }
+.delay-4 { transition-delay: 0.6s; }
+
+/* ===== HERO ANIMATIONS ===== */
+@keyframes heroFadeIn {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.hero__badge { animation: heroFadeIn 0.8s ease forwards 0.3s; opacity: 0; }
+.hero__title { animation: heroFadeIn 0.8s ease forwards 0.5s; opacity: 0; }
+.hero__desc { animation: heroFadeIn 0.8s ease forwards 0.7s; opacity: 0; }
+.hero__actions { animation: heroFadeIn 0.8s ease forwards 0.9s; opacity: 0; }
+.hero__scroll-indicator { animation: heroFadeIn 0.8s ease forwards 1.2s; opacity: 0; }
+.hero__stats { animation: heroFadeIn 0.8s ease forwards 1.0s; opacity: 0; }
+
+/* ===== COUNTER ANIMATION ===== */
+.hero__stat-num {
+  transition: none;
+}
+
+/* ===== HOVER EFFECTS ===== */
+.service__card,
+.testimonial,
+.blog-card,
+.flow__step {
+  will-change: transform;
+}
+
+/* ===== PULSE ===== */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.notice-bar__label {
+  animation: pulse 3s ease-in-out infinite;
+}
+
+/* ===== GRADIENT SHIFT ===== */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.cta-banner__bg {
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+}
+
+/* ===== FLOATING BTN ===== */
+@keyframes floatBtn {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+.floating-cta__tel.show,
+.floating-cta__contact.show {
+  animation: floatBtn 3s ease-in-out infinite;
+}
+.floating-cta__contact.show {
+  animation-delay: 1.5s;
+}
+
+/* ===== NUMBER GLOW ===== */
+.hero__stat-num.glow {
+  text-shadow: 0 0 20px rgba(126, 236, 216, 0.5);
+}
+
+/* ===== BLOG BLOG PAGE ===== */
+@keyframes slideInFromBottom {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.page-hero__content {
+  animation: heroFadeIn 1s ease forwards;
+}
+
+/* ===== FORM FOCUS ===== */
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  animation: none;
+}
+
+/* ===== TAG HOVER ===== */
+.blog-tag {
+  transition: all 0.2s ease;
+}
+.blog-tag:hover {
+  transform: scale(1.05);
+}
+
+/* ===== LOADING SKELETON ===== */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+/* ===== PAGE TRANSITION ===== */
+body {
+  animation: pageIn 0.4s ease forwards;
+}
+@keyframes pageIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

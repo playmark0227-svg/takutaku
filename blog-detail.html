@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ブログ詳細 | やすらぎ介護タクシー</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+  <link rel="stylesheet" href="src/styles/animations.css">
+  <link rel="stylesheet" href="src/styles/blog.css">
+</head>
+<body>
+
+  <header class="header scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon">🚗</span>
+        <div class="header__logo-text">
+          <span class="header__logo-main" style="color:var(--primary)">やすらぎ</span>
+          <span class="header__logo-sub" style="color:var(--text-light)">介護タクシー</span>
+        </div>
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html#service" class="header__nav-link">サービス</a></li>
+          <li><a href="index.html#features" class="header__nav-link">選ばれる理由</a></li>
+          <li><a href="price.html" class="header__nav-link">料金案内</a></li>
+          <li><a href="blog.html" class="header__nav-link" style="color:var(--primary);font-weight:700;">ブログ</a></li>
+          <li><a href="about.html" class="header__nav-link">会社案内</a></li>
+          <li><a href="contact.html" class="header__nav-link header__nav-link--cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:0120-000-000" class="header__tel">
+          <span class="header__tel-icon">📞</span>
+          <div>
+            <span class="header__tel-label">お気軽にどうぞ</span>
+            <span class="header__tel-number">0120-000-000</span>
+          </div>
+        </a>
+        <button class="header__menu-btn" id="menuBtn"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <ul class="mobile-menu__list">
+        <li><a href="index.html" class="mobile-menu__link">ホーム</a></li>
+        <li><a href="blog.html" class="mobile-menu__link">ブログ一覧</a></li>
+        <li><a href="price.html" class="mobile-menu__link">料金案内</a></li>
+        <li><a href="contact.html" class="mobile-menu__link">お問い合わせ</a></li>
+      </ul>
+      <a href="tel:0120-000-000" class="mobile-menu__tel">📞 0120-000-000</a>
+    </nav>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-bar">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="index.html">ホーム</a>
+          <span>›</span>
+          <a href="blog.html">ブログ</a>
+          <span>›</span>
+          <span id="breadcrumbTitle">記事</span>
+        </nav>
+      </div>
+    </div>
+
+    <div class="blog-detail-page">
+      <div class="container">
+        <div class="blog-detail__layout">
+          <!-- ARTICLE -->
+          <article class="blog-detail__article">
+            <div class="blog-detail__header">
+              <span class="blog-card__category" id="blogCategory">カテゴリー</span>
+              <h1 class="blog-detail__title" id="blogTitle">読み込み中...</h1>
+              <div class="blog-detail__meta">
+                <time id="blogDate">---</time>
+                <span class="blog-detail__author" id="blogAuthor">---</span>
+              </div>
+            </div>
+            <div class="blog-detail__thumbnail">
+              <img id="blogThumbnail" src="" alt="" class="blog-detail__img">
+            </div>
+            <div class="blog-detail__content" id="blogContent">
+              <!-- Content loaded by JS -->
+            </div>
+
+            <!-- Share -->
+            <div class="blog-detail__share">
+              <p class="blog-detail__share-title">この記事をシェアする</p>
+              <div class="blog-detail__share-btns">
+                <button class="share-btn share-btn--twitter" onclick="shareTwitter()">𝕏 Twitter</button>
+                <button class="share-btn share-btn--line" onclick="shareLine()">LINE</button>
+                <button class="share-btn share-btn--copy" onclick="copyUrl()">🔗 URLをコピー</button>
+              </div>
+            </div>
+
+            <!-- Back -->
+            <div class="blog-detail__back">
+              <a href="blog.html" class="btn btn--outline-dark">← ブログ一覧に戻る</a>
+            </div>
+          </article>
+
+          <!-- SIDEBAR -->
+          <aside class="blog-sidebar">
+            <div class="sidebar-widget">
+              <h3 class="sidebar-widget__title">目次</h3>
+              <nav class="blog-toc" id="blogToc">
+                <!-- Auto-generated -->
+              </nav>
+            </div>
+            <div class="sidebar-widget">
+              <h3 class="sidebar-widget__title">カテゴリー</h3>
+              <ul class="sidebar-categories">
+                <li><a href="blog.html">すべての記事</a></li>
+                <li><a href="blog.html">お役立ち情報</a></li>
+                <li><a href="blog.html">お出かけ情報</a></li>
+                <li><a href="blog.html">制度・費用</a></li>
+                <li><a href="blog.html">安全・車両</a></li>
+                <li><a href="blog.html">お知らせ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-widget sidebar-cta">
+              <p class="sidebar-cta__text">ご質問・ご相談はお気軽に！</p>
+              <a href="contact.html" class="btn btn--primary" style="width:100%;justify-content:center;">無料相談する</a>
+              <a href="tel:0120-000-000" style="display:block;text-align:center;margin-top:12px;font-weight:700;color:var(--primary);">📞 0120-000-000</a>
+            </div>
+          </aside>
+        </div>
+
+        <!-- RELATED POSTS -->
+        <section class="related-posts">
+          <h2 class="related-posts__title">関連記事</h2>
+          <div class="blog-preview__grid" id="relatedPosts">
+            <!-- Generated by JS -->
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span>🚗</span>
+            <div>
+              <span class="footer__logo-main">やすらぎ介護タクシー</span>
+              <span class="footer__logo-sub">Yasuragi Care Taxi</span>
+            </div>
+          </a>
+          <p class="footer__tagline">あなたの「行きたい」を、全力でサポートします。</p>
+        </div>
+        <nav class="footer__nav">
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-title">リンク</h4>
+            <ul>
+              <li><a href="index.html">ホーム</a></li>
+              <li><a href="blog.html">ブログ一覧</a></li>
+              <li><a href="price.html">料金案内</a></li>
+              <li><a href="contact.html">お問い合わせ</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2024 やすらぎ介護タクシー All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-cta" id="floatingCta">
+    <a href="tel:0120-000-000" class="floating-cta__tel"><span>📞</span><span>電話する</span></a>
+    <a href="contact.html" class="floating-cta__contact"><span>📋</span><span>相談する</span></a>
+  </div>
+  <button class="back-to-top" id="backToTop">▲</button>
+
+  <script src="src/components/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Generate TOC after content loads
+      const observer = new MutationObserver(() => {
+        const content = document.getElementById('blogContent');
+        const toc = document.getElementById('blogToc');
+        if (content && toc && content.innerHTML.trim()) {
+          const headings = content.querySelectorAll('h2, h3');
+          if (headings.length > 0) {
+            const tocItems = Array.from(headings).map((h, i) => {
+              h.id = `section-${i}`;
+              return `<a href="#section-${i}" class="blog-toc__link blog-toc__link--${h.tagName.toLowerCase()}">${h.textContent}</a>`;
+            }).join('');
+            toc.innerHTML = tocItems;
+          } else {
+            document.querySelector('.sidebar-widget:has(.blog-toc)')?.remove();
+          }
+          // Set breadcrumb
+          const title = document.getElementById('blogTitle');
+          const bc = document.getElementById('breadcrumbTitle');
+          if (title && bc) bc.textContent = title.textContent.slice(0, 30) + '...';
+          observer.disconnect();
+        }
+      });
+      observer.observe(document.getElementById('blogContent') || document.body, { childList: true, subtree: true });
+    });
+
+    function shareTwitter() {
+      window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(document.title)}&url=${encodeURIComponent(location.href)}`);
+    }
+    function shareLine() {
+      window.open(`https://line.me/R/msg/text/?${encodeURIComponent(document.title + '\n' + location.href)}`);
+    }
+    function copyUrl() {
+      navigator.clipboard.writeText(location.href).then(() => {
+        const btn = document.querySelector('.share-btn--copy');
+        btn.textContent = '✅ コピーしました！';
+        setTimeout(() => btn.textContent = '🔗 URLをコピー', 2000);
+      });
+    }
+  </script>
+</body>
+</html>

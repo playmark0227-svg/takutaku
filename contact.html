@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | やすらぎ介護タクシー</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+  <link rel="stylesheet" href="src/styles/animations.css">
+  <link rel="stylesheet" href="src/styles/blog.css">
+  <link rel="stylesheet" href="src/styles/pages.css">
+</head>
+<body>
+  <header class="header scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon">🚗</span>
+        <div class="header__logo-text">
+          <span class="header__logo-main" style="color:var(--primary)">やすらぎ</span>
+          <span class="header__logo-sub" style="color:var(--text-light)">介護タクシー</span>
+        </div>
+      </a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html#service" class="header__nav-link">サービス</a></li>
+          <li><a href="index.html#features" class="header__nav-link">選ばれる理由</a></li>
+          <li><a href="price.html" class="header__nav-link">料金案内</a></li>
+          <li><a href="blog.html" class="header__nav-link">ブログ</a></li>
+          <li><a href="about.html" class="header__nav-link">会社案内</a></li>
+          <li><a href="contact.html" class="header__nav-link header__nav-link--cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:0120-000-000" class="header__tel">
+          <span class="header__tel-icon">📞</span>
+          <div><span class="header__tel-label">お気軽にどうぞ</span><span class="header__tel-number">0120-000-000</span></div>
+        </a>
+        <button class="header__menu-btn" id="menuBtn"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <ul class="mobile-menu__list">
+        <li><a href="index.html" class="mobile-menu__link">ホーム</a></li>
+        <li><a href="price.html" class="mobile-menu__link">料金案内</a></li>
+        <li><a href="blog.html" class="mobile-menu__link">ブログ</a></li>
+        <li><a href="about.html" class="mobile-menu__link">会社案内</a></li>
+        <li><a href="contact.html" class="mobile-menu__link">お問い合わせ</a></li>
+      </ul>
+      <a href="tel:0120-000-000" class="mobile-menu__tel">📞 0120-000-000</a>
+    </nav>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg"></div>
+      <div class="page-hero__content">
+        <span class="page-hero__label">CONTACT</span>
+        <h1 class="page-hero__title">お問い合わせ</h1>
+        <p class="page-hero__desc">お気軽にご相談・ご予約ください。無料でお見積もりいたします。</p>
+        <div class="page-hero__breadcrumb">
+          <a href="index.html">ホーム</a><span>›</span><span>お問い合わせ</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="contact-page">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- FORM -->
+          <div class="contact-form-wrap reveal-up">
+            <h2 class="contact-form-title">お問い合わせフォーム</h2>
+            <p class="contact-form-desc">下記フォームにご入力の上、送信ボタンをクリックしてください。<br>通常24時間以内にご返信いたします。</p>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label class="form-label" for="name">
+                  お名前<span class="form-required">必須</span>
+                </label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="例）山田 花子" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="kana">
+                  フリガナ<span class="form-required">必須</span>
+                </label>
+                <input type="text" id="kana" name="kana" class="form-input" placeholder="例）ヤマダ ハナコ" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="tel">
+                  電話番号<span class="form-required">必須</span>
+                </label>
+                <input type="tel" id="tel" name="tel" class="form-input" placeholder="例）090-0000-0000" required>
+                <p class="form-hint">お急ぎの場合はお電話（0120-000-000）でもご相談いただけます。</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">
+                  メールアドレス
+                </label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="例）example@email.com">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="type">
+                  お問い合わせ種別<span class="form-required">必須</span>
+                </label>
+                <select id="type" name="type" class="form-select" required>
+                  <option value="">選択してください</option>
+                  <option value="reserve">ご予約・ご利用相談</option>
+                  <option value="price">料金のお見積もり</option>
+                  <option value="regular">定期利用のご相談</option>
+                  <option value="hospital">病院・通院送迎について</option>
+                  <option value="facility">施設間移送について</option>
+                  <option value="other">その他</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="useDate">
+                  ご利用希望日（わかる場合）
+                </label>
+                <input type="date" id="useDate" name="useDate" class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="departure">
+                  出発地
+                </label>
+                <input type="text" id="departure" name="departure" class="form-input" placeholder="例）○○市○○町（または施設名・病院名）">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="destination">
+                  目的地
+                </label>
+                <input type="text" id="destination" name="destination" class="form-input" placeholder="例）○○病院（または施設名）">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="wheelchair">
+                  車いす・ストレッチャーの有無
+                </label>
+                <select id="wheelchair" name="wheelchair" class="form-select">
+                  <option value="">選択してください</option>
+                  <option value="none">なし（歩行可能）</option>
+                  <option value="manual">手動車いす</option>
+                  <option value="electric">電動車いす</option>
+                  <option value="stretcher">ストレッチャー</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">
+                  ご要望・ご質問<span class="form-required">必須</span>
+                </label>
+                <textarea id="message" name="message" class="form-textarea" placeholder="ご利用の目的や特別なご要望など、何でもお気軽にご記入ください。" required></textarea>
+              </div>
+
+              <div class="form-group">
+                <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer">
+                  <input type="checkbox" required style="margin-top:3px;accent-color:var(--primary)">
+                  <span style="font-size:0.85rem;color:var(--text-mid);line-height:1.6">
+                    <a href="#" style="color:var(--primary);text-decoration:underline">プライバシーポリシー</a>に同意の上、送信します
+                  </span>
+                </label>
+              </div>
+
+              <button type="submit" class="form-submit">
+                送信する →
+              </button>
+            </form>
+
+            <!-- SUCCESS MESSAGE -->
+            <div id="formSuccess">
+              <div class="success-icon">✅</div>
+              <h3 class="success-title">お問い合わせを受け付けました</h3>
+              <p class="success-desc">
+                この度はやすらぎ介護タクシーへのお問い合わせありがとうございます。<br>
+                担当者より24時間以内にご連絡いたします。<br><br>
+                お急ぎの場合は、お電話（<a href="tel:0120-000-000" style="color:var(--primary);font-weight:700;">0120-000-000</a>）でもご連絡いただけます。
+              </p>
+            </div>
+          </div>
+
+          <!-- INFO SIDEBAR -->
+          <div class="contact-info reveal-right">
+            <div class="contact-info-card">
+              <h3 class="contact-info-card__title">📞 お電話でのお問い合わせ</h3>
+              <a href="tel:0120-000-000" class="contact-info-card__tel">0120-000-000</a>
+              <p class="contact-info-card__hours">受付時間：6:00〜23:00（年中無休）</p>
+              <p style="font-size:0.78rem;color:var(--text-light);margin-top:8px;">※通話料無料フリーダイヤルです</p>
+            </div>
+
+            <div class="contact-info-card">
+              <h3 class="contact-info-card__title">🕐 対応時間</h3>
+              <ul class="contact-info-card__list">
+                <li><span>⏰</span>営業時間：6:00〜23:00</li>
+                <li><span>📅</span>定休日：年中無休</li>
+                <li><span>✉️</span>メール返信：24時間以内</li>
+                <li><span>📞</span>急ぎの場合はお電話を</li>
+              </ul>
+            </div>
+
+            <div class="contact-info-card">
+              <h3 class="contact-info-card__title">📍 所在地</h3>
+              <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.7;">
+                〒000-0000<br>
+                ○○県○○市○○町1-2-3<br>
+                ○○ビル1階
+              </p>
+              <div style="margin-top:12px;background:var(--bg-gray);border-radius:8px;height:120px;display:flex;align-items:center;justify-content:center;font-size:0.85rem;color:var(--text-light);">
+                📍 地図を表示（実際のサイトに組み込み）
+              </div>
+            </div>
+
+            <div class="contact-info-card" style="background:linear-gradient(135deg,var(--primary-pale),rgba(240,123,45,0.06));border-color:rgba(26,140,118,0.2);">
+              <h3 class="contact-info-card__title">💡 よくある質問</h3>
+              <ul style="display:flex;flex-direction:column;gap:8px;font-size:0.83rem;color:var(--text-mid);">
+                <li><a href="#faq" style="color:var(--primary);">介護保険は使えますか？</a></li>
+                <li><a href="#faq" style="color:var(--primary);">当日の予約はできますか？</a></li>
+                <li><a href="#faq" style="color:var(--primary);">家族の同乗は可能ですか？</a></li>
+                <li><a href="#faq" style="color:var(--primary);">対応エリアを教えてください</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div id="faq" class="section-header" style="margin-top:80px">
+          <span class="section-label reveal-up">FAQ</span>
+          <h2 class="section-title reveal-up delay-1">よくあるご質問</h2>
+        </div>
+        <div class="faq-list reveal-up">
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <div class="faq-q-icon">Q</div>
+              <span>介護保険は使えますか？</span>
+              <span class="faq-arrow">▼</span>
+            </div>
+            <div class="faq-answer"><p>介護保険の「通院等乗降介助」サービスとして利用できる場合があります。要介護1以上の認定を受けており、ケアプランに組み込まれている場合が条件です。介護保険の適用可否はケアマネジャーにご確認いただくか、当社にご相談ください。なお、タクシー運賃部分は自費となります。</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <div class="faq-q-icon">Q</div>
+              <span>当日の予約はできますか？</span>
+              <span class="faq-arrow">▼</span>
+            </div>
+            <div class="faq-answer"><p>当日のご予約も可能です。ただし、車両の空き状況によりご希望に添えない場合があります。できる限り前日までにご予約いただくことをお勧めします。急を要する場合は、まずお電話（0120-000-000）でご相談ください。</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <div class="faq-q-icon">Q</div>
+              <span>家族も同乗できますか？</span>
+              <span class="faq-arrow">▼</span>
+            </div>
+            <div class="faq-answer"><p>はい、ご家族の方も同乗いただけます（車両の定員内）。ご予約時に同乗者の人数をお知らせください。なお、同乗者の方の料金は別途かかりません。</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <div class="faq-q-icon">Q</div>
+              <span>対応エリアを教えてください</span>
+              <span class="faq-arrow">▼</span>
+            </div>
+            <div class="faq-answer"><p>主に○○県全域に対応しています。隣接する他県への移送も対応可能です（別途、遠距離料金が発生します）。まずはお気軽にご相談ください。</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <div class="faq-q-icon">Q</div>
+              <span>キャンセルはいつまで無料ですか？</span>
+              <span class="faq-arrow">▼</span>
+            </div>
+            <div class="faq-answer"><p>前日の18時までは無料でキャンセルが可能です。当日2時間前以降は50%のキャンセル料が発生します。体調不良などやむを得ない場合はご相談ください。できる限り柔軟に対応いたします。</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <div class="faq-q-icon">Q</div>
+              <span>電動車いすは乗れますか？</span>
+              <span class="faq-arrow">▼</span>
+            </div>
+            <div class="faq-answer"><p>はい、電動車いすにも対応しています。ただし、電動車いすのサイズや重量によっては対応できない場合があります。事前にご利用の車いすのメーカー・型番・重量をお知らせください。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo"><span>🚗</span><div><span class="footer__logo-main">やすらぎ介護タクシー</span><span class="footer__logo-sub">Yasuragi Care Taxi</span></div></a>
+          <p class="footer__tagline">あなたの「行きたい」を、全力でサポートします。</p>
+        </div>
+        <nav class="footer__nav">
+          <div class="footer__nav-col"><h4 class="footer__nav-title">リンク</h4><ul><li><a href="index.html">ホーム</a></li><li><a href="price.html">料金案内</a></li><li><a href="blog.html">ブログ</a></li><li><a href="about.html">会社案内</a></li></ul></div>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom"><div class="container footer__bottom-inner"><p class="footer__copy">© 2024 やすらぎ介護タクシー All Rights Reserved.</p></div></div>
+  </footer>
+
+  <div class="floating-cta" id="floatingCta">
+    <a href="tel:0120-000-000" class="floating-cta__tel"><span>📞</span><span>電話する</span></a>
+    <a href="contact.html" class="floating-cta__contact"><span>📋</span><span>相談する</span></a>
+  </div>
+  <button class="back-to-top" id="backToTop">▲</button>
+
+  <script src="src/components/main.js"></script>
+  <script>
+    function toggleFaq(el) {
+      const item = el.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+  </script>
+</body>
+</html>

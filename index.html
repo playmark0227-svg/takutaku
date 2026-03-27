@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>やすらぎ介護タクシー | 心を込めた移送サービス</title>
+  <meta name="description" content="やすらぎ介護タクシーは、車いす・ストレッチャー対応の介護タクシーサービスです。病院への送迎、外出支援など、ご利用者様に安心・安全な移送をお届けします。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+  <link rel="stylesheet" href="src/styles/animations.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon">🚗</span>
+        <div class="header__logo-text">
+          <span class="header__logo-main">やすらぎ</span>
+          <span class="header__logo-sub">介護タクシー</span>
+        </div>
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="#service" class="header__nav-link">サービス</a></li>
+          <li><a href="#features" class="header__nav-link">選ばれる理由</a></li>
+          <li><a href="price.html" class="header__nav-link">料金案内</a></li>
+          <li><a href="blog.html" class="header__nav-link">ブログ</a></li>
+          <li><a href="about.html" class="header__nav-link">会社案内</a></li>
+          <li><a href="contact.html" class="header__nav-link header__nav-link--cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:0120-000-000" class="header__tel">
+          <span class="header__tel-icon">📞</span>
+          <div>
+            <span class="header__tel-label">お気軽にどうぞ</span>
+            <span class="header__tel-number">0120-000-000</span>
+          </div>
+        </a>
+        <button class="header__menu-btn" id="menuBtn" aria-label="メニュー">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <ul class="mobile-menu__list">
+        <li><a href="#service" class="mobile-menu__link" data-close-menu>サービス</a></li>
+        <li><a href="#features" class="mobile-menu__link" data-close-menu>選ばれる理由</a></li>
+        <li><a href="price.html" class="mobile-menu__link">料金案内</a></li>
+        <li><a href="blog.html" class="mobile-menu__link">ブログ</a></li>
+        <li><a href="about.html" class="mobile-menu__link">会社案内</a></li>
+        <li><a href="contact.html" class="mobile-menu__link">お問い合わせ</a></li>
+      </ul>
+      <a href="tel:0120-000-000" class="mobile-menu__tel">
+        📞 0120-000-000
+      </a>
+    </nav>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__video-wrap">
+        <video class="hero__video" autoplay muted loop playsinline>
+          <source src="public/assets/video/hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content">
+        <div class="hero__badge reveal-up">介護タクシー専門店</div>
+        <h1 class="hero__title reveal-up delay-1">
+          あなたの「行きたい」を<br>
+          <span class="hero__title-accent">全力でサポート</span>します
+        </h1>
+        <p class="hero__desc reveal-up delay-2">
+          車いす・ストレッチャー対応。<br>
+          病院送迎から外出支援まで、<br>
+          心を込めたドア・ツー・ドアサービス
+        </p>
+        <div class="hero__actions reveal-up delay-3">
+          <a href="contact.html" class="btn btn--primary btn--large">
+            <span>無料相談・予約する</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:0120-000-000" class="btn btn--outline btn--large">
+            <span>📞 今すぐ電話する</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator">
+        <span>SCROLL</span>
+        <div class="hero__scroll-bar"></div>
+      </div>
+      <!-- 実績バナー -->
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-count="1200">0</span>
+          <span class="hero__stat-unit">件以上</span>
+          <span class="hero__stat-label">年間送迎実績</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-count="98">0</span>
+          <span class="hero__stat-unit">%</span>
+          <span class="hero__stat-label">お客様満足度</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-count="365">0</span>
+          <span class="hero__stat-unit">日</span>
+          <span class="hero__stat-label">年中無休対応</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOTICE BAR ===== -->
+    <div class="notice-bar">
+      <div class="notice-bar__inner">
+        <span class="notice-bar__label">📢 お知らせ</span>
+        <div class="notice-bar__ticker">
+          <span>2024年4月より夜間対応エリアを拡大しました。詳しくはお問い合わせください。&nbsp;&nbsp;&nbsp;&nbsp;年末年始（12/31〜1/3）も通常通り営業しております。&nbsp;&nbsp;&nbsp;&nbsp;介護保険・障害者総合支援法対応サービスもご相談ください。</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section service" id="service">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">SERVICE</span>
+          <h2 class="section-title reveal-up delay-1">私たちのサービス</h2>
+          <p class="section-desc reveal-up delay-2">どんなご要望にも、誠心誠意お応えします</p>
+        </div>
+        <div class="service__grid">
+          <div class="service__card reveal-up delay-1">
+            <div class="service__card-icon">🏥</div>
+            <h3 class="service__card-title">病院・通院送迎</h3>
+            <p class="service__card-desc">定期通院はもちろん、急な受診にも迅速に対応。病院内での付き添いも承ります。</p>
+            <ul class="service__card-list">
+              <li>内科・外科・透析など全科対応</li>
+              <li>待ち時間の付き添いOK</li>
+              <li>複数施設の立ち寄りも可</li>
+            </ul>
+          </div>
+          <div class="service__card reveal-up delay-2">
+            <div class="service__card-icon">🛞</div>
+            <h3 class="service__card-title">車いす・ストレッチャー対応</h3>
+            <p class="service__card-desc">専用の福祉車両でスロープ・リフト完備。電動車いすにも対応しています。</p>
+            <ul class="service__card-list">
+              <li>スロープ・リフト付き車両</li>
+              <li>電動車いす対応</li>
+              <li>ストレッチャー搭載車あり</li>
+            </ul>
+          </div>
+          <div class="service__card reveal-up delay-3">
+            <div class="service__card-icon">🌸</div>
+            <h3 class="service__card-title">外出支援・お出かけサポート</h3>
+            <p class="service__card-desc">買い物、観光、お墓参り、冠婚葬祭など。「行きたい場所へ」をお手伝いします。</p>
+            <ul class="service__card-list">
+              <li>買い物・観光・レジャー</li>
+              <li>冠婚葬祭への付き添い</li>
+              <li>長距離移動も対応</li>
+            </ul>
+          </div>
+          <div class="service__card reveal-up delay-1">
+            <div class="service__card-icon">🏠</div>
+            <h3 class="service__card-title">施設間移送</h3>
+            <p class="service__card-desc">デイサービス・入退院・転院など施設間の移送を安全に行います。</p>
+            <ul class="service__card-list">
+              <li>デイサービス送迎</li>
+              <li>入退院・転院サポート</li>
+              <li>施設見学への送迎も可</li>
+            </ul>
+          </div>
+          <div class="service__card reveal-up delay-2">
+            <div class="service__card-icon">✈️</div>
+            <h3 class="service__card-title">空港・長距離移送</h3>
+            <p class="service__card-desc">空港送迎や遠方への移送も対応。旅行のサポートも安心してお任せください。</p>
+            <ul class="service__card-list">
+              <li>空港・新幹線駅への送迎</li>
+              <li>県内・県外の長距離対応</li>
+              <li>旅行同行サービス</li>
+            </ul>
+          </div>
+          <div class="service__card service__card--cta reveal-up delay-3">
+            <div class="service__card-icon">💬</div>
+            <h3 class="service__card-title">まずはご相談ください</h3>
+            <p class="service__card-desc">「こんなことできる？」という相談も大歓迎。お気軽にお電話・メールください。</p>
+            <a href="contact.html" class="btn btn--primary">無料相談はこちら</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="section features" id="features">
+      <div class="features__bg-pattern"></div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">WHY CHOOSE US</span>
+          <h2 class="section-title reveal-up delay-1">やすらぎが選ばれる<br>5つの理由</h2>
+        </div>
+        <div class="features__list">
+          <div class="features__item reveal-left">
+            <div class="features__item-num">01</div>
+            <div class="features__item-content">
+              <h3 class="features__item-title">介護福祉士・ヘルパー有資格者が対応</h3>
+              <p class="features__item-desc">乗降介助はもちろん、身体介護のプロがご乗車中もサポート。緊急時にも適切な対応ができるスタッフが同乗します。資格：介護福祉士・訪問介護員（ヘルパー）1〜2級</p>
+            </div>
+            <div class="features__item-icon">👨‍⚕️</div>
+          </div>
+          <div class="features__item features__item--reverse reveal-right">
+            <div class="features__item-num">02</div>
+            <div class="features__item-content">
+              <h3 class="features__item-title">完全予約制で待ち時間ゼロ</h3>
+              <p class="features__item-desc">お体の負担を最小限に。予約確定後は、ご指定の時間にお迎えに参ります。急な変更やキャンセルも柔軟に対応いたします。</p>
+            </div>
+            <div class="features__item-icon">📅</div>
+          </div>
+          <div class="features__item reveal-left">
+            <div class="features__item-num">03</div>
+            <div class="features__item-content">
+              <h3 class="features__item-title">清潔・安全な専用福祉車両</h3>
+              <p class="features__item-desc">車内は毎日清掃・消毒を徹底。スロープ・リフト・固定ベルトなど安全装備を完備し、揺れの少ない丁寧な運転を心がけています。</p>
+            </div>
+            <div class="features__item-icon">🚐</div>
+          </div>
+          <div class="features__item features__item--reverse reveal-right">
+            <div class="features__item-num">04</div>
+            <div class="features__item-content">
+              <h3 class="features__item-title">365日・早朝深夜も対応</h3>
+              <p class="features__item-desc">年中無休・早朝6時〜深夜23時まで対応可能。急な受診や緊急の移送もご相談ください。定期利用の方には優先予約制度もあります。</p>
+            </div>
+            <div class="features__item-icon">🌙</div>
+          </div>
+          <div class="features__item reveal-left">
+            <div class="features__item-num">05</div>
+            <div class="features__item-content">
+              <h3 class="features__item-title">明朗会計・わかりやすい料金体系</h3>
+              <p class="features__item-desc">事前見積もり無料。隠れた費用は一切なし。介護保険・障害者総合支援法の対象サービスもご利用いただけます。詳しくはお気軽にご相談ください。</p>
+            </div>
+            <div class="features__item-icon">💴</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">VOICE</span>
+          <h2 class="section-title reveal-up delay-1">お客様の声</h2>
+          <p class="section-desc reveal-up delay-2">実際にご利用いただいたお客様からの声をご紹介します</p>
+        </div>
+        <div class="testimonials__grid">
+          <div class="testimonial reveal-up delay-1">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">「毎週の透析送迎でお世話になっています。ドライバーさんがとても丁寧で、体調が悪い日も笑顔で接してくれます。本当に助かっています。」</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">👴</div>
+              <div>
+                <span class="testimonial__name">T.M 様（72歳）</span>
+                <span class="testimonial__detail">透析送迎 / 月3回ご利用</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial reveal-up delay-2">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">「母の退院時にお願いしました。病院スタッフとのやり取りもしていただき、スムーズに自宅に戻れました。また必ずお願いします！」</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">👩</div>
+              <div>
+                <span class="testimonial__name">K.S 様（45歳）</span>
+                <span class="testimonial__detail">退院サポート / 単発ご利用</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial reveal-up delay-3">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">「父の最後のお花見に連れて行ってもらえました。ドライバーさんが花見の写真も撮ってくれて、家族みんな感動しました。」</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">👦</div>
+              <div>
+                <span class="testimonial__name">Y.H 様（50歳）</span>
+                <span class="testimonial__detail">外出支援・お花見 / 単発ご利用</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FLOW ===== -->
+    <section class="section flow">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">FLOW</span>
+          <h2 class="section-title reveal-up delay-1">ご利用の流れ</h2>
+          <p class="section-desc reveal-up delay-2">初めての方も安心。シンプル3ステップ</p>
+        </div>
+        <div class="flow__steps">
+          <div class="flow__step reveal-up delay-1">
+            <div class="flow__step-num">STEP 1</div>
+            <div class="flow__step-icon">📞</div>
+            <h3 class="flow__step-title">お電話・メールでご相談</h3>
+            <p class="flow__step-desc">ご利用日時・場所・お体の状態などをお聞かせください。無料でご相談いただけます。</p>
+          </div>
+          <div class="flow__step-arrow reveal-up delay-2">▶</div>
+          <div class="flow__step reveal-up delay-2">
+            <div class="flow__step-num">STEP 2</div>
+            <div class="flow__step-icon">📋</div>
+            <h3 class="flow__step-title">お見積もり・ご予約確定</h3>
+            <p class="flow__step-desc">料金のご案内をした上で、ご予約を確定します。当日変更も柔軟に対応します。</p>
+          </div>
+          <div class="flow__step-arrow reveal-up delay-3">▶</div>
+          <div class="flow__step reveal-up delay-3">
+            <div class="flow__step-num">STEP 3</div>
+            <div class="flow__step-icon">🚗</div>
+            <h3 class="flow__step-title">当日サービス提供</h3>
+            <p class="flow__step-desc">ご指定の時間・場所にお迎え。安全・丁寧にお送りします。ご乗車中の介助も行います。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BLOG PREVIEW ===== -->
+    <section class="section blog-preview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">BLOG</span>
+          <h2 class="section-title reveal-up delay-1">スタッフブログ</h2>
+          <p class="section-desc reveal-up delay-2">介護タクシーに関する情報やスタッフの日常をお届けします</p>
+        </div>
+        <div class="blog-preview__grid">
+          <a href="blog-detail.html?id=1" class="blog-card reveal-up delay-1">
+            <div class="blog-card__img-wrap">
+              <img src="https://sspark.genspark.ai/cfimages?u1=lSE5plqQQy%2B8MoGFrQYJS5vUbYnlU%2BjkonbxKpTf%2BsQ13ADetFks8kYttnqYPLS7mLddxiDHheKIF2Q0L1aQcA7Lj3WmsguK9CNVj9FbaK%2F7oi%2B3cZlI814nKzfO&u2=VwQuQaCM%2FpOGHGAw&width=2560" alt="介護タクシーの利用方法" class="blog-card__img" loading="lazy">
+              <span class="blog-card__category">お役立ち情報</span>
+            </div>
+            <div class="blog-card__body">
+              <time class="blog-card__date">2024年3月15日</time>
+              <h3 class="blog-card__title">初めて介護タクシーを使う方へ〜準備から当日の流れまで〜</h3>
+              <p class="blog-card__excerpt">介護タクシーを初めてご利用される方のために、事前準備から当日の流れまでわかりやすくご説明します...</p>
+            </div>
+          </a>
+          <a href="blog-detail.html?id=2" class="blog-card reveal-up delay-2">
+            <div class="blog-card__img-wrap">
+              <img src="https://sspark.genspark.ai/cfimages?u1=Hx39oesMvpS%2Fvh0%2BdTm75JSwolQpRTitvzqpJ070y3llv1ibydC0DgvRWq0AS%2FWYwYa9plc7jYzAVLywHtGMUd9%2FiQIobMJbopov%2Fg20x0FYrfsGmrxP3YBGO8ZNwkHrPYQ%3D&u2=2iC4qejzCOplmUPU&width=2560" alt="車いすで旅行" class="blog-card__img" loading="lazy">
+              <span class="blog-card__category">お出かけ情報</span>
+            </div>
+            <div class="blog-card__body">
+              <time class="blog-card__date">2024年3月8日</time>
+              <h3 class="blog-card__title">車いすで楽しむ春のお花見スポット〜関東近郊おすすめ5選〜</h3>
+              <p class="blog-card__excerpt">車いすをご利用の方でも安心して楽しめるバリアフリーなお花見スポットをご紹介します...</p>
+            </div>
+          </a>
+          <a href="blog-detail.html?id=3" class="blog-card reveal-up delay-3">
+            <div class="blog-card__img-wrap">
+              <img src="https://sspark.genspark.ai/cfimages?u1=h8dbvA4f%2BzFDqlPmBXU54Jb5QoTOHyF003wHrmX%2FRBYiZ92zlTasZ%2BNree1NqvGI8rwJTbMQ2TkQ4XG3O2TWnJdVoiK7vGp1Z1uJxeUIv79xvAhB4Ctt9RgR1Al8TGJT6A%3D%3D&u2=7s20U7%2BR3BQ%2BpYpT&width=2560" alt="介護保険と介護タクシー" class="blog-card__img" loading="lazy">
+              <span class="blog-card__category">制度・費用</span>
+            </div>
+            <div class="blog-card__body">
+              <time class="blog-card__date">2024年2月28日</time>
+              <h3 class="blog-card__title">介護保険で介護タクシーは使える？自費との違いを徹底解説</h3>
+              <p class="blog-card__excerpt">介護保険適用の介護タクシーと自費の介護タクシーの違いについて、わかりやすく解説します...</p>
+            </div>
+          </a>
+        </div>
+        <div class="text-center reveal-up" style="margin-top: 3rem;">
+          <a href="blog.html" class="btn btn--outline-dark btn--large">ブログ一覧を見る →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA BANNER ===== -->
+    <section class="cta-banner">
+      <div class="cta-banner__bg"></div>
+      <div class="container">
+        <div class="cta-banner__content reveal-up">
+          <h2 class="cta-banner__title">まずはお気軽にご相談ください</h2>
+          <p class="cta-banner__desc">「こんなことできる？」という小さな疑問でも大歓迎。<br>専任スタッフが丁寧にお答えします。</p>
+          <div class="cta-banner__actions">
+            <a href="contact.html" class="btn btn--white btn--large">
+              <span>📋 無料相談フォーム</span>
+            </a>
+            <a href="tel:0120-000-000" class="btn btn--outline-white btn--large">
+              <span>📞 0120-000-000</span>
+            </a>
+          </div>
+          <p class="cta-banner__note">受付時間：6:00〜23:00（年中無休）</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span>🚗</span>
+            <div>
+              <span class="footer__logo-main">やすらぎ介護タクシー</span>
+              <span class="footer__logo-sub">Yasuragi Care Taxi</span>
+            </div>
+          </a>
+          <p class="footer__tagline">あなたの「行きたい」を、<br>全力でサポートします。</p>
+          <div class="footer__contact-info">
+            <p>📞 <a href="tel:0120-000-000">0120-000-000</a></p>
+            <p>✉️ <a href="mailto:info@yasuragi-taxi.example.com">info@yasuragi-taxi.example.com</a></p>
+            <p>📍 〒000-0000 ○○県○○市○○町1-2-3</p>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-title">サービス</h4>
+            <ul>
+              <li><a href="#service">病院・通院送迎</a></li>
+              <li><a href="#service">車いす対応</a></li>
+              <li><a href="#service">外出支援</a></li>
+              <li><a href="#service">施設間移送</a></li>
+              <li><a href="#service">長距離・空港送迎</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-title">会社情報</h4>
+            <ul>
+              <li><a href="about.html">会社概要</a></li>
+              <li><a href="about.html#staff">スタッフ紹介</a></li>
+              <li><a href="price.html">料金案内</a></li>
+              <li><a href="blog.html">ブログ</a></li>
+              <li><a href="contact.html">お問い合わせ</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-title">営業情報</h4>
+            <ul>
+              <li>営業時間：6:00〜23:00</li>
+              <li>定休日：年中無休</li>
+              <li>対応エリア：○○県全域</li>
+              <li>隣接県も要相談</li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2024 やすらぎ介護タクシー All Rights Reserved.</p>
+        <div class="footer__links">
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">利用規約</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING CTA ===== -->
+  <div class="floating-cta" id="floatingCta">
+    <a href="tel:0120-000-000" class="floating-cta__tel">
+      <span>📞</span>
+      <span>電話する</span>
+    </a>
+    <a href="contact.html" class="floating-cta__contact">
+      <span>📋</span>
+      <span>相談する</span>
+    </a>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="トップへ戻る">▲</button>
+
+  <script src="src/components/main.js"></script>
+</body>
+</html>
